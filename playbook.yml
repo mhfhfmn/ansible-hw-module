@@ -1,0 +1,10 @@
+---
+- name: Single task with my_own_module
+  hosts: localhost
+  connection: local
+  gather_facts: false
+  tasks:
+    - name: Create file via my_own_module
+      my_own_module:
+        path: /tmp/test_file_playbook.txt
+        content: "Test string playbook\n"
